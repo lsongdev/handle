@@ -157,7 +157,7 @@ watchEffect(() => {
         <div flex gap2>
           <a
             class="btn"
-            :href="`/?dev=hey&d=${dayNo - 1}`"
+            :href="`?dev=hey&d=${dayNo - 1}`"
           >
             上一天
           </a>
@@ -169,7 +169,7 @@ watchEffect(() => {
           </button>
           <a
             class="btn"
-            :href="`/?dev=hey&d=${dayNo + 1}`"
+            :href="`?dev=hey&d=${dayNo + 1}`"
           >
             下一天
           </a>
